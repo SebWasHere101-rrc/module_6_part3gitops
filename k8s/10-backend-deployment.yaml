@@ -19,7 +19,7 @@ spec:
         - name: ghcr-creds
       containers:
         - name: backend
-          image: ghcr.io/sebwashere101-rrc/module_6_part3-backend:c09e33b396b6093b6ea68759593eda79e857a799
+          image: ghcr.io/sebwashere101-rrc/module_6_part3-backend:df241cd794d23fc0b329857c97fc07a925a18171
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
